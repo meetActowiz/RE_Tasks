@@ -1,0 +1,1 @@
+Extract this archive before starting. Each Task_XX folder is an independent input directory. Sample expected outputs assume 2026-12-23; use the actual system date unless instructed to reproduce the sample. Files are synthetic practice data. Keep a backup before renaming or moving files. No solutions included.

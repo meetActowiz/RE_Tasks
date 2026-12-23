@@ -1,0 +1,9 @@
+{
+  "products": [
+    {
+      "id": 101,
+      "name": "Sample product",
+      "price": 19.99
+    }
+  ]
+}
